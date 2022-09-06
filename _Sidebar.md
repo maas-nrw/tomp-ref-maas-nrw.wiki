@@ -1,1 +1,1 @@
-Test sidebar
+[Test link](www.apple.com)
